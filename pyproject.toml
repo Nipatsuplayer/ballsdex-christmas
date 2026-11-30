@@ -1,0 +1,16 @@
+[project]
+name = "ballsdex-christmas"
+version = "0.1.0"
+description = "An automatic Christmas advent calendar event for BallsDex."
+license = "MIT"
+authors = [
+    { name = "Nipatsu" },
+]
+dependencies = []
+
+[tool.setuptools]
+packages = [
+    "christmas",
+    "christmas.migrations",
+    "christmas.package",
+]
